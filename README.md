@@ -1,4 +1,4 @@
-# GDG - Smart Resource Allocation project
+# Smart Resource Allocation project
 
 By Kosuru Venkata Sai Aditya
 
