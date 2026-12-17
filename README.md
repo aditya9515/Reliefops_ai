@@ -9,11 +9,11 @@
     then allocate scarce response assets across all open cases with a global planning workflow.
     <br />
     <br />
-    <a href="https://github.com/aditya9515/GDG"><strong>View Repository</strong></a>
+    <a href="https://github.com/aditya9515/Reliefops_ai"><strong>View Repository</strong></a>
     |
-    <a href="https://github.com/aditya9515/GDG/issues">Report Bug</a>
+    <a href="https://github.com/aditya9515/Reliefops_ai/issues">Report Bug</a>
     |
-    <a href="https://github.com/aditya9515/GDG/issues">Request Feature</a>
+    <a href="https://github.com/aditya9515/Reliefops_ai/issues">Request Feature</a>
   </p>
 </div>
 
@@ -53,6 +53,12 @@
     <li><a href="#contact">Contact</a></li>
   </ol>
 </details>
+
+## Follow a report through review
+
+Start with [setup](#getting-started) and use a synthetic report. Compare the extracted fields with the source, correct any mismatch and confirm the record before reviewing the dispatch plan. Check extraction quality separately from the allocation rules.
+
+[Architecture](#architecture-overview) · [Core workflows](#core-workflows) · [Testing](#testing)
 
 ## About The Project
 
@@ -277,7 +283,7 @@ For full cloud-backed functionality, you will also want:
 1. Clone the repository.
 
    ```sh
-   git clone https://github.com/aditya9515/GDG.git
+   git clone https://github.com/aditya9515/Reliefops_ai.git
    cd GDG
    ```
 
@@ -487,7 +493,7 @@ For deployment details, see the docs in `docs/`, especially the Firebase App Hos
 - [ ] deeper geospatial overlays and tracking
 - [ ] more multilingual and low-connectivity workflows
 
-See the [open issues](https://github.com/aditya9515/GDG/issues) for future improvements and bug tracking.
+See the [open issues](https://github.com/aditya9515/Reliefops_ai/issues) for future improvements and bug tracking.
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
@@ -517,7 +523,7 @@ When changing operational logic, please prefer explainable and reviewable behavi
 
 Maintainer: **Kosuru Venkata Sai Aditya**
 
-- Project repository: [https://github.com/aditya9515/GDG](https://github.com/aditya9515/GDG)
-- Issues: [https://github.com/aditya9515/GDG/issues](https://github.com/aditya9515/GDG/issues)
+- Project repository: [https://github.com/aditya9515/Reliefops_ai](https://github.com/aditya9515/Reliefops_ai)
+- Issues: [https://github.com/aditya9515/Reliefops_ai/issues](https://github.com/aditya9515/Reliefops_ai/issues)
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
