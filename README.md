@@ -226,7 +226,7 @@ This avoids the common trap of "smart-looking" dispatch output that cannot be tr
 ## Project Structure
 
 ```text
-GDG/
+Reliefops_ai/
 ├── api/
 │   ├── app/
 │   │   ├── api/routes/
@@ -284,7 +284,7 @@ For full cloud-backed functionality, you will also want:
 
    ```sh
    git clone https://github.com/aditya9515/Reliefops_ai.git
-   cd GDG
+   cd Reliefops_ai
    ```
 
 2. Install the root helper package.
